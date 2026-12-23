@@ -10,7 +10,7 @@ I also implemented inverse kinematics, which allows the arm to move towards a se
 
 ## Project Preview
 
-![Two-Link Robotic Arm Simulator](images/robotic_arm_simulator.png)
+![Two-Link Robotic Arm Simulator](robotic_arm_simulator.png)
 
 ## What can it do?
 
